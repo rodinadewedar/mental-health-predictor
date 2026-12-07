@@ -49,3 +49,7 @@ The full analysis is in `notebook.ipynb`.
 app.py  train_model.py  requirements.txt  Dockerfile  notebook.ipynb
 data/   static/ (index.html, style.css, script.js)
 ```
+## Screenshots
+![Form](form.jpeg)
+![Result](result.jpeg)
+![API docs](api-docs.jpeg)
