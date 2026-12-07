@@ -3,7 +3,7 @@
 Web app that estimates a student's mental health score (0-100) from daily habits
 (social media, AI tools, sleep, physical activity, physical health, age, gender, education).
 
-**Live demo:** [_(add URL after deployment)_](https://mental-health-predictor-g0zt.onrender.com/)
+**Live demo:** (https://mental-health-predictor-g0zt.onrender.com/)
 
 ## Run locally
 ```
