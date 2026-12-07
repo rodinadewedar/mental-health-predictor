@@ -43,7 +43,10 @@ The full analysis is in `notebook.ipynb`.
 - The model explains about 24% of the variance; predictions are rough estimates.
 - The dataset appears synthetic; results may not hold for real students.
 - Statistical relationships only, not causal. This is not a medical diagnosis.
-
+## Screenshots
+![Form](form.jpeg)
+![Result](result.jpeg)
+![API docs](api-docs.jpeg)
 ## Structure
 ```
 app.py  train_model.py  requirements.txt  Dockerfile  notebook.ipynb
