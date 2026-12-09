@@ -22,7 +22,7 @@ docker run -p 8000:8000 mental-health
 ```
 python train_model.py
 ```
-Reads `data/AI_SocialMedia_Student_Dataset.csv`, removes 1,000 duplicate rows, splits 80/20,
+Reads `data/AI_SocialMedia_Student_Dataset.csv`, splits 80/20,
 compares Linear Regression (baseline) with a tuned Random Forest, and saves the better one
 (by cross-validation MAE) to `final_mental_health_model.pkl`. Results are in `metrics.json`.
 The full analysis is in `notebook.ipynb`.
