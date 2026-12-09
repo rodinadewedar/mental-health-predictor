@@ -36,8 +36,8 @@ The full analysis is in `notebook.ipynb`.
 ## Results (held-out test set, 3,000 rows)
 | Model | MAE | RMSE | R² |
 |---|---|---|---|
-| Linear Regression (baseline) | 6.44 | 8.15 | 0.24 |
-| Random Forest (tuned) | 6.49 | 8.21 | 0.23 |
+| Linear Regression (baseline) | 6.329 | 8.013 | 0.239 |
+| Random Forest (tuned) | 6.299 | 7.971 | 0.247 |
 
 ## Limitations
 - The model explains about 24% of the variance; predictions are rough estimates.
