@@ -3,7 +3,10 @@
 Web app that estimates a student's mental health score (0-100) from daily habits
 (social media, AI tools, sleep, physical activity, physical health, age, gender, education).
 
-**Live demo:** https://mental-health-predictor-g0zt.onrender.com
+**Live demo:** https://mental-health-predictor-g0zt.onrender.com  
+_(free hosting: the first load after inactivity can take about a minute)_
+
+Docs: [Architecture](docs/ARCHITECTURE.md) · [User guide](docs/USER_GUIDE.md) · [API](docs/API.md) · [Market readiness](docs/MARKET_READINESS.md)
 
 ## Run locally
 ```
@@ -22,10 +25,7 @@ docker run -p 8000:8000 mental-health
 ```
 python train_model.py
 ```
-Reads `data/AI_SocialMedia_Student_Dataset.csv`, splits 80/20,
-compares Linear Regression (baseline) with a tuned Random Forest, and saves the better one
-(by cross-validation MAE) to `final_mental_health_model.pkl`. Results are in `metrics.json`.
-The full analysis is in `notebook.ipynb`.
+Reads `data/AI_SocialMedia_Student_Dataset.csv` (16,000 rows), splits it 80/20 (12,800 train / 3,200 test), fits the preprocessing on the training data only, compares Linear Regression (baseline), Decision Tree and Random Forest, and saves the optimized Random Forest pipeline to `final_mental_health_model.pkl`. Results are in `metrics.json`. The full analysis (EDA, comparison, tuning) is in `notebook.ipynb`.
 
 ## API
 | Method | Path | Description |
@@ -33,14 +33,16 @@ The full analysis is in `notebook.ipynb`.
 | GET | `/health` | Health check |
 | POST | `/predict` | Body: the 8 student fields (see `/docs`). Returns `predicted_mental_health_score` |
 
-## Results (held-out test set, 3,000 rows)
+## Results (held-out test set, 3,200 rows)
 | Model | MAE | RMSE | R² |
 |---|---|---|---|
-| Linear Regression (baseline) | 6.329 | 8.013 | 0.239 |
-| Random Forest (tuned) | 6.299 | 7.971 | 0.247 |
+| Linear Regression (baseline) | 6.33 | 8.01 | 0.24 |
+| Decision Tree | 6.92 | 8.87 | 0.07 |
+| Random Forest | 6.30 | 7.97 | 0.25 |
+| **Optimized Random Forest (final)** | **6.20** | **7.90** | **0.26** |
 
 ## Limitations
-- The model explains about 24% of the variance; predictions are rough estimates.
+- The model explains about 26% of the variance; predictions are rough estimates.
 - The dataset appears synthetic; results may not hold for real students.
 - Statistical relationships only, not causal. This is not a medical diagnosis.
 
@@ -49,6 +51,7 @@ The full analysis is in `notebook.ipynb`.
 app.py  train_model.py  requirements.txt  Dockerfile  notebook.ipynb
 data/   static/ (index.html, style.css, script.js)
 ```
+
 ## Screenshots
 ![Form](form.jpeg)
 ![Result](result.jpeg)

@@ -15,4 +15,4 @@
 - If the server is unreachable, the page says it cannot reach the backend.
 
 ## Important
-The score is a statistical estimate (the model explains about 24% of the variation in the data). It is **not** a medical diagnosis. If you are worried about your mental health, talk to a qualified professional.
+The score is a statistical estimate (the model explains about 26% of the variation in the data). It is **not** a medical diagnosis. If you are worried about your mental health, talk to a qualified professional.

@@ -1,23 +1,38 @@
 {
-  "rows_removed_duplicates": 1000,
-  "n_rows": 15000,
-  "n_train": 12000,
-  "n_test": 3000,
-  "selected": "Linear Regression (baseline)",
+  "n_rows": 16000,
+  "n_train": 12800,
+  "n_test": 3200,
+  "selected": "Optimized Random Forest",
+  "best_params": {
+    "n_estimators": 200,
+    "max_depth": 15,
+    "min_samples_split": 2,
+    "min_samples_leaf": 2
+  },
   "results": [
     {
       "model": "Linear Regression (baseline)",
-      "cv_mae": 6.373,
-      "test_mae": 6.442,
-      "test_rmse": 8.147,
-      "test_r2": 0.242
+      "mae": 6.329,
+      "rmse": 8.013,
+      "r2": 0.239
     },
     {
-      "model": "Random Forest (tuned)",
-      "cv_mae": 6.407,
-      "test_mae": 6.493,
-      "test_rmse": 8.206,
-      "test_r2": 0.231
+      "model": "Decision Tree",
+      "mae": 6.921,
+      "rmse": 8.871,
+      "r2": 0.067
+    },
+    {
+      "model": "Random Forest",
+      "mae": 6.299,
+      "rmse": 7.97,
+      "r2": 0.247
+    },
+    {
+      "model": "Optimized Random Forest",
+      "mae": 6.198,
+      "rmse": 7.899,
+      "r2": 0.26
     }
   ]
 }

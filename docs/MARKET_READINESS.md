@@ -20,7 +20,7 @@ A free, instant, no-login tool that shows students how everyday habits (sleep, s
 - Next improvements: retrain on real survey data, personalised habit tips, and multi-language support (including Arabic).
 
 ## Limitations
-- The model explains about 24% of the variance (R² ≈ 0.24, MAE ≈ 6.4 points), so individual predictions are rough.
+- The model explains about 26% of the variance (R² ≈ 0.26, MAE ≈ 6.2 points), so individual predictions are rough.
 - The dataset appears synthetic and may not represent real students; it is not validated clinically.
 - Results show statistical association, not cause and effect.
 - Not a medical device and not a diagnosis; no personal data is stored by the app.
