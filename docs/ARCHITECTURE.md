@@ -34,7 +34,3 @@ scikit-learn Pipeline (final_mental_health_model.pkl)
 5. Random Forest tuned with GridSearchCV (3-fold cross-validation, MAE).
 6. The optimized Random Forest is saved together with the preprocessing in one pipeline.
 
-## Design decisions
-- Preprocessing lives inside the saved pipeline so the API and training can never drift apart.
-- The API and the page share one URL, so no CORS or address configuration is needed.
-- Pinned versions in `requirements.txt` so the pickled model loads reliably.
