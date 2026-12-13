@@ -26,9 +26,10 @@ scikit-learn Pipeline (final_mental_health_model.pkl)
 | Training | `train_model.py`, `notebook.ipynb` | Cleaning, split, model comparison, saving |
 | Deployment | `Dockerfile`, `requirements.txt` | Reproducible setup, hosted on Render |
 
-![pipeline](../pipeline.jpeg)
 
 ## ML pipeline
+![pipeline](../pipeline.jpeg)
+
 1. Load the CSV (16,000 rows, 10 columns) and drop `Student_ID`.
 2. 80/20 split (12,800 train / 3,200 test).
 3. Preprocessing fitted on training data only: median imputation + standard scaling for numbers, most-frequent imputation + one-hot encoding for Gender and Education level.
