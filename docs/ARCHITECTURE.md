@@ -1,7 +1,7 @@
 # Architecture
 # System Architecture
 
-![System Architecture](Arch.jpeg)
+![System Architecture](../Arch.jpeg)
 
 
 ```
