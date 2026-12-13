@@ -1,4 +1,7 @@
 # Architecture
+# System Architecture
+
+![System Architecture](docs/Arch.jpg)
 
 ```
 Browser (static/index.html, style.css, script.js)
