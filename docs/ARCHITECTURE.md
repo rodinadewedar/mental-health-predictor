@@ -1,8 +1,8 @@
 # Architecture
 # System Architecture
 
-![System Architecture]
-Arch.jpg
+![System Architecture](Arch.jpeg)
+
 
 ```
 Browser (static/index.html, style.css, script.js)
